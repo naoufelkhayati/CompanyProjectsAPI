@@ -4,8 +4,8 @@ builder.Services.AddOpenApi();
 
 var app = builder.Build();
 
-if (app.Environment.IsDevelopment())
-{
+//if (app.Environment.IsDevelopment())
+//{
    app.MapOpenApi();
    app.UseSwaggerUI(options =>
     {
@@ -14,7 +14,7 @@ if (app.Environment.IsDevelopment())
             "My API V1"
         );
     });
-}
+//}
 
 var tasks = new List<TaskItem>
 {
