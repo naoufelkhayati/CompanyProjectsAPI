@@ -29,4 +29,4 @@ EXPOSE 8080
 COPY --from=build /app/publish .
 
 # Définition du point d'entrée pour lancer l'API
-ENTRYPOINT ["dotnet", "TasksApi.dll"]
+ENTRYPOINT ["dotnet", "CompanyProjectsApi.dll"]
