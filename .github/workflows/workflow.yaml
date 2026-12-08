@@ -23,7 +23,7 @@ jobs:
         run: dotnet restore src/CompanyProjectsApi/CompanyProjectsApi.csproj
 
       - name: Execute Tests
-        run: dotnet test --configuration Release --no-restore
+        run: dotnet test tests/CompanyProjectsAPI.Tests/CompanyProjectsAPI.Tests.csproj --configuration Release --no-restore
 
   publish:
     name: Build & Push Docker Image
